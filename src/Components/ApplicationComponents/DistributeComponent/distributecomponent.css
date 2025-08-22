@@ -1,15 +1,20 @@
+.distribute_module_form_graph{
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+}
 .distribute_content_left{
     width: 74%;
-    background-color: #FFF;
+   background-color: #FFF;
     border-radius: 6px;
     padding: 10px;
 }
 
 .distribute_content_graph{
     width: 25%;
-    background-color: #FFF;
     border-radius: 6px;
     padding: 10px;
+    background-color: #FFF;
 }
 
 .distribute_content_top{

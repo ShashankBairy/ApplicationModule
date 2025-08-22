@@ -9,6 +9,36 @@ const DistributeComponent = () => {
   // States to handle the selected tab and route change
   const [selectedTab, setSelectedTab] = useState("zone");
 
+  const pathLocation = useLocation();
+
+  const currentPathLocation = pathLocation.pathname;
+ 
+  // Render specific content based on active route
+  const renderGraphContent = () => {
+    if (currentPathLocation.includes("zone")) {
+      return <div>Graph Content for Zone</div>; // Replace with actual Graph component
+    }
+    if (currentPathLocation.includes("dgm")) {
+      return <div>Graph Content for DGM</div>; // Replace with actual Graph component
+    }
+    if (currentPathLocation.includes("campus")) {
+      return <div>Graph Content for Campus</div>; // Replace with actual Graph component
+    }
+  };
+ 
+  // const renderTableContent = () => {
+  //   if (currentPath.includes("zone")) {
+  //     return <div>{<TableContent currentPath={"zone"} />}</div>; // Replace with actual Table component
+  //   }
+  //   if (currentPath.includes("dgm")) {
+  //     return <div>{<TableContent currentPath={"dgm"} />}</div>; // Replace with actual Table component
+  //   }
+  //   if (currentPath.includes("campus")) {
+  //     return <div>{<TableContent currentPath={"campus"} />}</div>; // Replace with actual Table component
+  //   }
+  // };
+  
+
   // Function to handle active tab styling based on selected tab
   const handleTabChange = (tab) => {
     setSelectedTab(tab);
@@ -27,7 +57,8 @@ const DistributeComponent = () => {
 
   return (
     <>
-      <div className="distribute_content_left">
+      <div className="distribute_module_form_graph">
+         <div className="distribute_content_left">
         <div className="distribute_content_top">
           <div className="distribute_content_top_left">
             {applicationnavtabsicon}
@@ -76,7 +107,11 @@ const DistributeComponent = () => {
         </div>
       </div>
       <div className="distribute_content_graph">
-        
+         {renderGraphContent()}
+      </div>
+      </div>
+      <div className="distribute_table_content">
+
       </div>
     </>
   );
