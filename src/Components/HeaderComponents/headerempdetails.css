@@ -1,0 +1,24 @@
+.header_emp_details{
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.emp_profile_img{
+    border-radius: 50%;
+    width: 34px;
+    height: 34px;
+}
+
+.emp_name{
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--Gray-700, #344054);
+}
+
+.emp_role{
+    color: #676767;
+    font-size: 12px;
+    font-weight: 400;
+}
+
